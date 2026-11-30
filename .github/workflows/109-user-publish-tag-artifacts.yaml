@@ -256,14 +256,14 @@ jobs:
           } >>"${GITHUB_STEP_SUMMARY}"
 
       - name: Upload Node Build Archive
-        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4.6.2
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
         with:
           name: node-build-release-${{ needs.resolve.outputs.version }}
           path: ${{ runner.temp }}/artifact-release
           if-no-files-found: error
 
       - name: Upload Node Build Contents
-        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4.6.2
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
         with:
           name: node-build-artifacts-${{ needs.resolve.outputs.version }}
           path: ${{ runner.temp }}/artifact-build
@@ -470,7 +470,7 @@ jobs:
           } >>"${GITHUB_STEP_SUMMARY}"
 
       - name: Upload Bundle (Workflow Artifact)
-        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4.6.2
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
         with:
           name: maven-central-bundle-${{ env.VERSION }}
           path: ${{ steps.bundle.outputs.file }}
@@ -878,7 +878,7 @@ jobs:
 
       - name: Upload Manifests
         if: ${{ !cancelled() }}
-        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4.6.2
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
         with:
           name: production-image-manifests
           path: ${{ env.DOCKER_MANIFEST_PATH }}
