@@ -24,7 +24,7 @@ val pbj = pluginVersions.version("com.hedera.pbj.pbj-compiler")
 // protobuf-java-util 4.36.0 exports a package that is already exported by protobuf-java 4.36.0,
 // which is unsupported by Java Modules. Since we use the -utils for JsonFormat only,
 // it's okay to pin an older version:
-val protobuf = "4.36.0"
+val protobuf = "4.36.2"
 val protobufUtil = "4.35.1"
 
 val prometheusSimpleclient = "0.16.0"
