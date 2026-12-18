@@ -39,7 +39,7 @@ jobs:
       branch-exists: ${{ steps.resolve.outputs.branch-exists }}
     steps:
       - name: Prepare Runner
-        uses: pandaswhocode/initialize-github-job@5dbfbc4329ceab48a57d983325dadbd3ec8123e9 # v1.2.2
+        uses: pandaswhocode/initialize-github-job@74303607c68fe88ff9b7bfc05c40ca948fa04b13 # v1.5.0
 
       - name: Resolve Version and Branch
         id: resolve
@@ -94,7 +94,7 @@ jobs:
       DRY_RUN: ${{ inputs.dry-run-enabled }}
     steps:
       - name: Prepare Runner
-        uses: pandaswhocode/initialize-github-job@5dbfbc4329ceab48a57d983325dadbd3ec8123e9 # v1.2.2
+        uses: pandaswhocode/initialize-github-job@74303607c68fe88ff9b7bfc05c40ca948fa04b13 # v1.5.0
         with:
           checkout: "true"
           checkout-ref: ${{ needs.resolve.outputs.branch }}

@@ -107,7 +107,7 @@ jobs:
       image-registries: ${{ steps.resolve.outputs.image-registries }}
     steps:
       - name: Prepare Runner
-        uses: pandaswhocode/initialize-github-job@c96d9edf7816b4f333b558f2e07fe81ebf1e822d # v1.3.0
+        uses: pandaswhocode/initialize-github-job@74303607c68fe88ff9b7bfc05c40ca948fa04b13 # v1.5.0
         with:
           setup-jq: "true"
 
@@ -213,7 +213,7 @@ jobs:
       COMMIT_SHORT: ${{ needs.resolve.outputs.commit-short }}
     steps:
       - name: Prepare Runner
-        uses: pandaswhocode/initialize-github-job@c96d9edf7816b4f333b558f2e07fe81ebf1e822d # v1.3.0
+        uses: pandaswhocode/initialize-github-job@74303607c68fe88ff9b7bfc05c40ca948fa04b13 # v1.5.0
 
       - name: Authenticate to Google Cloud
         uses: step-security/google-github-auth@40f6deebd366f16c782d7a0ad0844e3b96a032a6 # v2.1.10
@@ -282,7 +282,7 @@ jobs:
       id-token: write
     steps:
       - name: Prepare Runner
-        uses: pandaswhocode/initialize-github-job@c96d9edf7816b4f333b558f2e07fe81ebf1e822d # v1.3.0
+        uses: pandaswhocode/initialize-github-job@74303607c68fe88ff9b7bfc05c40ca948fa04b13 # v1.5.0
 
       - name: Restore Node Build Archive
         uses: actions/download-artifact@d3f86a106a0bac45b974a628896c90dbdf5c8093 # v4.3.0
@@ -345,7 +345,7 @@ jobs:
       VERSION: ${{ needs.resolve.outputs.version }}
     steps:
       - name: Prepare Runner
-        uses: pandaswhocode/initialize-github-job@c96d9edf7816b4f333b558f2e07fe81ebf1e822d # v1.3.0
+        uses: pandaswhocode/initialize-github-job@74303607c68fe88ff9b7bfc05c40ca948fa04b13 # v1.5.0
         with:
           checkout: "true"
           checkout-ref: ${{ needs.resolve.outputs.commit }}
@@ -558,7 +558,7 @@ jobs:
       COMMIT_SHORT: ${{ needs.resolve.outputs.commit-short }}
     steps:
       - name: Prepare Runner
-        uses: pandaswhocode/initialize-github-job@c96d9edf7816b4f333b558f2e07fe81ebf1e822d # v1.3.0
+        uses: pandaswhocode/initialize-github-job@74303607c68fe88ff9b7bfc05c40ca948fa04b13 # v1.5.0
         with:
           checkout: "true"
           checkout-ref: ${{ needs.resolve.outputs.commit }}
@@ -687,7 +687,7 @@ jobs:
       CONTEXT: hedera-node/infrastructure/docker/containers/production-next/consensus-node
     steps:
       - name: Prepare Runner
-        uses: pandaswhocode/initialize-github-job@c96d9edf7816b4f333b558f2e07fe81ebf1e822d # v1.3.0
+        uses: pandaswhocode/initialize-github-job@74303607c68fe88ff9b7bfc05c40ca948fa04b13 # v1.5.0
         with:
           checkout: "true"
           checkout-ref: ${{ needs.resolve.outputs.commit }}
@@ -814,7 +814,7 @@ jobs:
       id-token: write
     steps:
       - name: Prepare Runner
-        uses: pandaswhocode/initialize-github-job@c96d9edf7816b4f333b558f2e07fe81ebf1e822d # v1.3.0
+        uses: pandaswhocode/initialize-github-job@74303607c68fe88ff9b7bfc05c40ca948fa04b13 # v1.5.0
         with:
           checkout: "true"
           checkout-ref: ${{ needs.resolve.outputs.commit }}
@@ -901,7 +901,7 @@ jobs:
       CONTAINERS: hedera-node/infrastructure/docker/containers/local-node
     steps:
       - name: Prepare Runner
-        uses: pandaswhocode/initialize-github-job@c96d9edf7816b4f333b558f2e07fe81ebf1e822d # v1.3.0
+        uses: pandaswhocode/initialize-github-job@74303607c68fe88ff9b7bfc05c40ca948fa04b13 # v1.5.0
         with:
           checkout: "true"
           checkout-ref: ${{ needs.resolve.outputs.commit }}
@@ -1019,7 +1019,7 @@ jobs:
       DRY_RUN: ${{ inputs.dry-run-enabled }}
     steps:
       - name: Prepare Runner
-        uses: pandaswhocode/initialize-github-job@c96d9edf7816b4f333b558f2e07fe81ebf1e822d # v1.3.0
+        uses: pandaswhocode/initialize-github-job@74303607c68fe88ff9b7bfc05c40ca948fa04b13 # v1.5.0
         with:
           checkout: "true"
           checkout-ref: ${{ needs.resolve.outputs.commit }}
